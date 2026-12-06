@@ -1,60 +1,49 @@
 {
-  "lastUpdated": "2026-12-05T20:06:57.334Z",
+  "lastUpdated": "2026-12-06T20:07:02.085Z",
   "articles": [
+    {
+      "id": "e858568236054e8f",
+      "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+      "author": "NFL Nation",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
+      "publishedAt": "2026-12-06T19:36:24Z",
+      "excerpt": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+      "content": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+      "scrapedAt": "2026-12-06T20:06:54.476Z"
+    },
+    {
+      "id": "963c923f3a209d46",
+      "title": "NFL Week 13 arrivals: Rome Odunze leads pregame fashion",
+      "author": "ESPN staff",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "publishedAt": "2026-12-06T16:51:55Z",
+      "excerpt": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "content": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "scrapedAt": "2026-12-06T20:06:54.477Z"
+    },
     {
       "id": "63271e05adaaf6f6",
       "title": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
       "author": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "publishedAt": "2026-12-05T18:26:46Z",
+      "publishedAt": "2026-12-06T14:29:20Z",
       "excerpt": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
       "content": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
-      "scrapedAt": "2026-12-05T20:06:50.391Z"
+      "scrapedAt": "2026-12-06T20:06:54.477Z"
     },
     {
-      "id": "8c9131e203f9d7f6",
-      "title": "Game Preview: Jaguars vs. Bears | 2026 Week 13",
+      "id": "7f435acce9e18dc6",
+      "title": "Vote your favorite Bears to the 2027 Pro Bowl",
       "author": null,
       "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13",
-      "publishedAt": "2026-12-05T17:56:00.000Z",
-      "excerpt": "The Bears will seek their seventh straight win and look to improve to 10-2 Sunday when they host the AFC South-leading Jaguars (8-3) at Soldier Field.",
-      "content": "The Bears will seek their seventh straight win and look to improve to 10-2 Sunday when they host the AFC South-leading Jaguars (8-3) at Soldier Field.",
-      "scrapedAt": "2026-12-05T20:06:54.079Z"
-    },
-    {
-      "id": "3ef5237036bb8b5c",
-      "title": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
-      "author": "Michael Dirocco",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
-      "publishedAt": "2026-12-04T21:37:18Z",
-      "excerpt": "Jaguars WR Parker Washington and RB Bhayshul Tuten will not play against the Bears on Sunday as they miss their second consecutive game with injuries.",
-      "content": "Jaguars WR Parker Washington and RB Bhayshul Tuten will not play against the Bears on Sunday as they miss their second consecutive game with injuries.",
-      "scrapedAt": "2026-12-05T20:06:50.391Z"
-    },
-    {
-      "id": "4e99b7d28d0f97d5",
-      "title": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
-      "author": "Courtney Cronin",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
-      "publishedAt": "2026-12-04T20:50:47Z",
-      "excerpt": "The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
-      "content": "The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
-      "scrapedAt": "2026-12-05T20:06:50.391Z"
-    },
-    {
-      "id": "3083a9ce2c1f9915",
-      "title": "Injury Update: Colston Loveland out, Darnell Wright questionable for Jaguars game",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/injury-update-colston-loveland-out-darnell-wright-questionable-for-jaguars-game",
-      "publishedAt": "2026-12-04T20:44:14.000Z",
-      "excerpt": "Bears tight end Colston Loveland has been ruled out of Sunday’s home game against the Jaguars with a knee injury, while right tackle Darnell Wright is questionable due to a calf injury he suffered in practice.",
-      "content": "Bears tight end Colston Loveland has been ruled out of Sunday’s home game against the Jaguars with a knee injury, while right tackle Darnell Wright is questionable due to a calf injury he suffered in practice.",
-      "scrapedAt": "2026-12-05T20:06:54.079Z"
+      "sourceUrl": "https://www.chicagobears.com/news/vote-your-favorite-bears-to-2027-pro-bowl",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "excerpt": "2027 Pro Bowl voting kicked off Sunday and runs through Friday, Dec. 25. Fans can vote for their favorite Bears by visiting ChicagoBears.com/ProBowl.",
+      "content": "2027 Pro Bowl voting kicked off Sunday and runs through Friday, Dec. 25. Fans can vote for their favorite Bears by visiting ChicagoBears.com/ProBowl.",
+      "scrapedAt": "2026-12-06T20:06:57.067Z"
     },
     {
       "id": "3405b081ae295f39",
@@ -62,32 +51,10 @@
       "author": "Anthony Gharib",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-      "publishedAt": "2026-12-04T19:43:09Z",
+      "publishedAt": "2026-12-06T02:28:13Z",
       "excerpt": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
       "content": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "scrapedAt": "2026-12-05T20:06:50.391Z"
-    },
-    {
-      "id": "891eed42170cd69e",
-      "title": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
-      "author": "ESPN staff",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
-      "publishedAt": "2026-12-04T19:30:35Z",
-      "excerpt": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
-      "content": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
-      "scrapedAt": "2026-12-05T20:06:50.391Z"
-    },
-    {
-      "id": "174f6a2b03cc211f",
-      "title": "Why Swagu 'leans heavily' toward a Bears win over Jags",
-      "author": null,
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/video/clip/_/id/50685129/why-swagu-leans-heavily-bears-win-jags",
-      "publishedAt": "2026-12-04T19:01:10Z",
-      "excerpt": "Why Swagu 'leans heavily' toward a Bears win over Jags",
-      "content": "Why Swagu 'leans heavily' toward a Bears win over Jags",
-      "scrapedAt": "2026-12-05T20:06:50.391Z"
+      "scrapedAt": "2026-12-06T20:06:54.477Z"
     },
     {
       "id": "2314365724c741f7",
@@ -7535,6 +7502,50 @@
       "excerpt": null,
       "content": "",
       "scrapedAt": "2026-12-05T20:06:54.482Z"
+    },
+    {
+      "id": "605c2a70ed05bff9",
+      "title": "Column: Despite progress, the drama in the Chicago Bears stadium saga never really ends",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/06/chicago-bears-stadium-saga-mlb-lockout/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-06T20:06:57.718Z"
+    },
+    {
+      "id": "db0fe38ba8148409",
+      "title": "Chicago Bears vs. Jacksonville Jaguars: Everything you need to know about the Week 13 game before kickoff",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/06/chicago-bears-jacksonville-jaguars-week-13-updates/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-06T20:06:57.718Z"
+    },
+    {
+      "id": "304189dbc25ceb23",
+      "title": "Column: Ben Johnson has transformed the Chicago Bears into a team that can outscore its defensive flaws",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/05/chicago-bears-ben-johnson-shootouts-defense/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-06T20:06:57.719Z"
+    },
+    {
+      "id": "ef5878edd490be91",
+      "title": "3 pass catchers the Chicago Bears will need to step up during Colston Loveland’s injury absence",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/05/chicago-bears-pass-catchers-colston-loveland/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-06T20:06:57.719Z"
     }
   ]
 }
