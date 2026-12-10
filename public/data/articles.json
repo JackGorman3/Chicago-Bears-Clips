@@ -1,49 +1,115 @@
 {
-  "lastUpdated": "2026-12-08T23:20:14.891Z",
+  "lastUpdated": "2026-12-10T02:40:11.446Z",
   "articles": [
+    {
+      "id": "5615854094621a4c",
+      "title": "Rapport between Caleb Williams, Rome Odunze paying on-field dividends",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/rapport-between-caleb-williams-rome-odunze-paying-on-field-dividends",
+      "publishedAt": "2026-12-10T00:26:00.000Z",
+      "excerpt": "In their third season together, the bond between Bears quarterback Caleb Williams and receiver Rome Odunze continues to grow off the field and between the white lines.",
+      "content": "In their third season together, the bond between Bears quarterback Caleb Williams and receiver Rome Odunze continues to grow off the field and between the white lines.",
+      "scrapedAt": "2026-12-10T02:40:03.668Z"
+    },
+    {
+      "id": "8daa29ff24a52e90",
+      "title": "Bears release CB Tyrique Stevenson after reduced playing time",
+      "author": null,
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/video/clip/_/id/50735489/bears-release-cb-tyrique-stevenson-reduced-playing",
+      "publishedAt": "2026-12-09T22:37:28Z",
+      "excerpt": "Courtney Cronin discusses the Bears' decision to release Tyrique Stevenson as Malik Muhammad steps into a larger role.",
+      "content": "Courtney Cronin discusses the Bears' decision to release Tyrique Stevenson as Malik Muhammad steps into a larger role.",
+      "scrapedAt": "2026-12-10T02:39:59.111Z"
+    },
+    {
+      "id": "3d291a5957715e1b",
+      "title": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
+      "author": "Courtney Cronin",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50733764/bears-johnson-cb-stevenson-release-mutually-beneficial",
+      "publishedAt": "2026-12-09T21:51:25Z",
+      "excerpt": "Bears coach Ben Johnson characterized the release of veteran cornerback Tyrique Stevenson as mutually beneficial for the player and team.",
+      "content": "Bears coach Ben Johnson characterized the release of veteran cornerback Tyrique Stevenson as mutually beneficial for the player and team.",
+      "scrapedAt": "2026-12-10T02:39:59.111Z"
+    },
+    {
+      "id": "a4d9e289625bc337",
+      "title": "Bears CB Jaylon Johnson finding his groove at perfect time",
+      "author": "Courtney Cronin",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50725097/bears-jaylon-johnson-contract",
+      "publishedAt": "2026-12-09T18:18:47Z",
+      "excerpt": "With no guaranteed money after this season, it's basically a contract year for Johnson, who's making his case.",
+      "content": "With no guaranteed money after this season, it's basically a contract year for Johnson, who's making his case.",
+      "scrapedAt": "2026-12-10T02:39:59.111Z"
+    },
+    {
+      "id": "8bea70d22277d815",
+      "title": "Bears CB Jaylon Johnson named NFC Defensive Player of the Week",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/bears-cb-jaylon-johnson-named-nfc-defensive-player-of-the-week",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "excerpt": "Registering two interceptions and a sack in a four-play span in the Bears’ win over the Jaguars has earned Jaylon Johnson NFC Defensive Player of the Week honors.",
+      "content": "Registering two interceptions and a sack in a four-play span in the Bears’ win over the Jaguars has earned Jaylon Johnson NFC Defensive Player of the Week honors.",
+      "scrapedAt": "2026-12-10T02:40:03.669Z"
+    },
+    {
+      "id": "4d1b1883fe422cd7",
+      "title": "Bears honor UK superfan Martin Haig with Super Bowl surprise",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/bears-honor-uk-superfan-martin-haig-with-super-bowl-surprise",
+      "publishedAt": "2026-12-09T15:03:00.000Z",
+      "excerpt": "During the Bears' win over the Saints Nov. 22 at Soldier Field, the organization surprised international superfan Martin Haig with a pair of Super Bowl tickets through the NFL’s Super Bowl Ticket Giveaway program, which lets clubs reward a deserving fan of their choice with a trip to the big game.",
+      "content": "During the Bears' win over the Saints Nov. 22 at Soldier Field, the organization surprised international superfan Martin Haig with a pair of Super Bowl tickets through the NFL’s Super Bowl Ticket Giveaway program, which lets clubs reward a deserving fan of their choice with a trip to the big game.",
+      "scrapedAt": "2026-12-10T02:40:03.669Z"
+    },
+    {
+      "id": "f6e8f54644ab7b22",
+      "title": "How to watch, listen to, stream Bears-Dolphins Week 14 game",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-miami-dolphins-2026-week-14-listen-stream-tv-radio-football-online-nfl",
+      "publishedAt": "2026-12-09T14:49:00.000Z",
+      "excerpt": "Here's where to watch, listen to and stream the Bears' Week 14 matchup with the Dolphins, which kicks off at noon CT Sunday, Dec. 13 in Miami.",
+      "content": "Here's where to watch, listen to and stream the Bears' Week 14 matchup with the Dolphins, which kicks off at noon CT Sunday, Dec. 13 in Miami.",
+      "scrapedAt": "2026-12-10T02:40:03.670Z"
+    },
     {
       "id": "4a647eebbad853f2",
       "title": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
       "author": "Courtney Cronin",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
-      "publishedAt": "2026-12-08T23:07:54Z",
+      "publishedAt": "2026-12-09T13:28:38Z",
       "excerpt": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
       "content": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
-      "scrapedAt": "2026-12-08T23:20:03.689Z"
+      "scrapedAt": "2026-12-10T02:39:59.111Z"
     },
     {
-      "id": "2ce3352ae3a9d0eb",
-      "title": "Chicago Bears announce roster moves",
+      "id": "d5681a156a75fc43",
+      "title": "Tyrique Stevenson waived by Bears",
       "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-december-8-2026",
-      "publishedAt": "2026-12-08T22:02:11.000Z",
-      "excerpt": "The Chicago Bears on Tuesday signed defensive back Isaac Yiadom to the active roster, waived defensive back Tyrique Stevenson Sr. and signed defensive lineman Jamree Kromah to the practice squad.",
-      "content": "The Chicago Bears on Tuesday signed defensive back Isaac Yiadom to the active roster, waived defensive back Tyrique Stevenson Sr. and signed defensive lineman Jamree Kromah to the practice squad.",
-      "scrapedAt": "2026-12-08T23:20:08.340Z"
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/video/clip/_/id/50731353/tyrique-stevenson-waived-bears",
+      "publishedAt": "2026-12-09T13:28:03Z",
+      "excerpt": "Tyrique Stevenson waived by Bears",
+      "content": "Tyrique Stevenson waived by Bears",
+      "scrapedAt": "2026-12-10T02:39:59.111Z"
     },
     {
-      "id": "577851231a8b8d15",
-      "title": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
-      "author": "Doug Greenberg",
+      "id": "a1fc5a2e2db4d820",
+      "title": "Africans in NFL - Rome Odunze shines on offense and Boye Mafe on defense in week 13",
+      "author": "Leonard Solms",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
-      "publishedAt": "2026-12-08T19:04:54Z",
-      "excerpt": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-      "content": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-      "scrapedAt": "2026-12-08T23:20:03.689Z"
-    },
-    {
-      "id": "99405d7281ce8742",
-      "title": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
-      "author": "NFL Nation",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks",
-      "publishedAt": "2026-12-08T17:49:03Z",
-      "excerpt": "How does every NFL team stack up heading into Week 13? We made our 1-32 list and went through early draft strategy for each team.",
-      "content": "How does every NFL team stack up heading into Week 13? We made our 1-32 list and went through early draft strategy for each team.",
-      "scrapedAt": "2026-12-08T23:20:03.689Z"
+      "sourceUrl": "https://www.espn.com/espn/story/_/id/50729575/africans-nfl-rome-odunze-boye-mafe-week-13",
+      "publishedAt": "2026-12-09T07:17:03Z",
+      "excerpt": "Rome Odunze scored two touchdowns in a Chicago Bears win for the second game running in week 13 as they beat the Jacksonville Jaguars 27-9, while Boye Mafe became the league's sack leader for the 2026 season.",
+      "content": "Rome Odunze scored two touchdowns in a Chicago Bears win for the second game running in week 13 as they beat the Jacksonville Jaguars 27-9, while Boye Mafe became the league's sack leader for the 2026 season.",
+      "scrapedAt": "2026-12-10T02:39:59.111Z"
     },
     {
       "id": "3563efb15b04cff2",
@@ -51,54 +117,10 @@
       "author": "NFL Nation",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
-      "publishedAt": "2026-12-08T17:05:42Z",
+      "publishedAt": "2026-12-09T01:13:45Z",
       "excerpt": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
       "content": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
-      "scrapedAt": "2026-12-08T23:20:03.689Z"
-    },
-    {
-      "id": "c10c4143be21c1e1",
-      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
-      "author": "ESPN",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
-      "publishedAt": "2026-12-08T14:46:33Z",
-      "excerpt": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
-      "content": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
-      "scrapedAt": "2026-12-08T23:20:03.689Z"
-    },
-    {
-      "id": "963c923f3a209d46",
-      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-      "author": "Cameron Wolfe",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-      "publishedAt": "2026-12-08T00:05:15Z",
-      "excerpt": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "content": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "scrapedAt": "2026-12-08T23:20:03.689Z"
-    },
-    {
-      "id": "dcbf0c0ee29f2d82",
-      "title": "5 things that stood out to Bears coach Ben Johnson in Week 13 win",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/5-things-that-stood-out-to-bears-coach-ben-johnson-in-week-13-win",
-      "publishedAt": "2026-12-07T23:18:24.000Z",
-      "excerpt": "After watching tape of Sunday’s 27-9 win over the Jaguars at Soldier Field, Bears coach Ben Johnson spoke to the media about Jaylon Johnson’s historic performance, Cam Lewis stepping up as a starter and more.",
-      "content": "After watching tape of Sunday’s 27-9 win over the Jaguars at Soldier Field, Bears coach Ben Johnson spoke to the media about Jaylon Johnson’s historic performance, Cam Lewis stepping up as a starter and more.",
-      "scrapedAt": "2026-12-08T23:20:08.340Z"
-    },
-    {
-      "id": "eb7d166e94ea0fee",
-      "title": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-      "author": "Courtney Cronin",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
-      "publishedAt": "2026-12-07T23:17:21Z",
-      "excerpt": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
-      "content": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
-      "scrapedAt": "2026-12-08T23:20:03.689Z"
+      "scrapedAt": "2026-12-10T02:39:59.111Z"
     },
     {
       "id": "2314365724c741f7",
@@ -7645,6 +7667,50 @@
       "excerpt": null,
       "content": "",
       "scrapedAt": "2026-12-08T23:20:09.324Z"
+    },
+    {
+      "id": "3833590a405feed5",
+      "title": "Rookie Malik Muhammad II earns Chicago Bears’ trust at CB, leading to Tyrique Stevenson’s departure",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/09/chicago-bears-tyrique-stevenson-malik-muhammad/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-10T02:40:05.644Z"
+    },
+    {
+      "id": "77f31c3b01e803d4",
+      "title": "Chicago Bears Q&A: How can they combat all the blitzing? Is Logan Jones an option at center?",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/09/chicago-bears-mailbag-caleb-williams-logan-jones/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-10T02:40:05.644Z"
+    },
+    {
+      "id": "affbd1b070a93345",
+      "title": "Here’s the kicker: Robbie Gould is special teams coach for Montini football",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/09/robbie-gould-joins-montini-football/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-10T02:40:05.644Z"
+    },
+    {
+      "id": "23a649b8c8f63fed",
+      "title": "Would a suburban Bears stadium be a taxpayer burden? Arlington Heights officials say no.",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/08/bears-stadium-taxpayer-burden-arlington-heights-officials-say-no/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-10T02:40:05.644Z"
     }
   ]
 }
