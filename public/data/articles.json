@@ -1,27 +1,16 @@
 {
-  "lastUpdated": "2026-12-11T05:34:20.843Z",
+  "lastUpdated": "2026-12-12T05:31:07.758Z",
   "articles": [
     {
-      "id": "cd8c283b2afac1c3",
-      "title": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
-      "author": "ESPN Staff",
+      "id": "3ba4704d3220d9d7",
+      "title": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
+      "author": "Ben Solak",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
-      "publishedAt": "2026-12-11T00:23:45Z",
-      "excerpt": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
-      "content": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
-      "scrapedAt": "2026-12-11T05:34:13.180Z"
-    },
-    {
-      "id": "5940ea0abc2f7301",
-      "title": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
-      "author": "Marcel Louis-Jacques",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins",
-      "publishedAt": "2026-12-11T00:06:02Z",
-      "excerpt": "Cornerback Tyrique Stevenson Sr. is signing with the Dolphins, sources told ESPN on Thursday.",
-      "content": "Cornerback Tyrique Stevenson Sr. is signing with the Dolphins, sources told ESPN on Thursday.",
-      "scrapedAt": "2026-12-11T05:34:13.180Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
+      "publishedAt": "2026-12-12T00:08:56Z",
+      "excerpt": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
+      "content": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
+      "scrapedAt": "2026-12-12T05:31:00.671Z"
     },
     {
       "id": "1482438e61c773ad",
@@ -29,54 +18,76 @@
       "author": "Anthony Gharib",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-      "publishedAt": "2026-12-10T23:04:48Z",
+      "publishedAt": "2026-12-11T21:34:16Z",
       "excerpt": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
       "content": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "scrapedAt": "2026-12-11T05:34:13.180Z"
+      "scrapedAt": "2026-12-12T05:31:00.671Z"
     },
     {
-      "id": "5dff1f7ae5cb9a4a",
-      "title": "5 things we learned from Bears coordinators",
+      "id": "a945de9091c3de5c",
+      "title": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+      "author": "Courtney Cronin",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+      "publishedAt": "2026-12-11T20:55:59Z",
+      "excerpt": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+      "content": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+      "scrapedAt": "2026-12-12T05:31:00.671Z"
+    },
+    {
+      "id": "23a5e1e762723bce",
+      "title": "Injury Update: Kyler Gordon set to return vs. Dolphins",
       "author": null,
       "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/5-things-we-learned-from-bears-coordinators-week-13-2026",
-      "publishedAt": "2026-12-10T21:39:34.000Z",
-      "excerpt": "Bears coordinators Press Taylor, Dennis Allen and Richard Hightower spoke to the media Thursday about the origin of a play that resulted in a key touchdown against the Jaguars, the growth of third-year defensive end Austin Booker and more.",
-      "content": "Bears coordinators Press Taylor, Dennis Allen and Richard Hightower spoke to the media Thursday about the origin of a play that resulted in a key touchdown against the Jaguars, the growth of third-year defensive end Austin Booker and more.",
-      "scrapedAt": "2026-12-11T05:34:16.267Z"
+      "sourceUrl": "https://www.chicagobears.com/news/injury-update-kyler-gordon-set-to-return-vs-dolphins",
+      "publishedAt": "2026-12-11T20:34:01.000Z",
+      "excerpt": "Bears nickel back Kyler Gordon is expected to return to the field for this Sunday’s game in Miami after missing the past three contests with a shoulder injury he sustained Nov. 8 against the Buccaneers.",
+      "content": "Bears nickel back Kyler Gordon is expected to return to the field for this Sunday’s game in Miami after missing the past three contests with a shoulder injury he sustained Nov. 8 against the Buccaneers.",
+      "scrapedAt": "2026-12-12T05:31:03.761Z"
     },
     {
-      "id": "e2ea96f52952a37b",
-      "title": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
-      "author": "Aaron Schatz, Jordan Reid and NFL Nation",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects",
-      "publishedAt": "2026-12-10T17:14:49Z",
-      "excerpt": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
-      "content": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
-      "scrapedAt": "2026-12-11T05:34:13.181Z"
-    },
-    {
-      "id": "d29eb2e8372a276a",
-      "title": "Chicago looks to extend win streak Sunday in Miami, and the Bears might bring some fans with them",
-      "author": null,
-      "source": "ESPN",
-      "sourceUrl": "http://www.espn.com/nfl/preview?gameId=401873111",
-      "publishedAt": "2026-12-10T15:50:33Z",
-      "excerpt": "— Being a Miami Dolphins fan is generational. They show up in the good years, they show up in the not-so-good years, and they do it even though many of them weren't even around the last time the team won a Super Bowl or even won a playoff game.",
-      "content": "— Being a Miami Dolphins fan is generational. They show up in the good years, they show up in the not-so-good years, and they do it even though many of them weren't even around the last time the team won a Super Bowl or even won a playoff game.",
-      "scrapedAt": "2026-12-11T05:34:13.181Z"
-    },
-    {
-      "id": "bdcbd34f5a998e5d",
-      "title": "Caleb Williams named Bears' 2026 Walter Payton Man of the Year club winner",
+      "id": "ecb14722a8ffadde",
+      "title": "Bears Season Ticket Holder highlighted in Premier League's 'Discovering Football' feature",
       "author": null,
       "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/caleb-williams-named-bears-2026-walter-payton-man-of-the-year-club-winner",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "excerpt": "The Bears on Thursday announced quarterback Caleb Williams as their club winner of the 2026 Walter Payton NFL Man of the Year Award presented by Nationwide. The league’s most prestigious award, which honors Bears Hall of Fame running back Walter Payton, recognizes players who demonstrate excellence on the field and a steadfast commitment to making a positive impact in their communities, just as Sw",
-      "content": "The Bears on Thursday announced quarterback Caleb Williams as their club winner of the 2026 Walter Payton NFL Man of the Year Award presented by Nationwide. The league’s most prestigious award, which honors Bears Hall of Fame running back Walter Payton, recognizes players who demonstrate excellence on the field and a steadfast commitment to making a positive impact in their communities, just as Sw",
-      "scrapedAt": "2026-12-11T05:34:16.267Z"
+      "sourceUrl": "https://www.chicagobears.com/news/bears-season-ticket-holder-highlighted-in-premier-league-s-discovering-football-feature",
+      "publishedAt": "2026-12-11T16:30:00.000Z",
+      "excerpt": "As part of the NFL UK’s “Discovering Football” feature, which premiered Friday on the Premier League's YouTube channel, Bears Season Ticket Holder \"Big Keith\" Kinzler was selected to participate in a “fan exchange,” where an NFL fan travels to the UK to attend a Premier League match and a Premier League supporter visits the United States to watch an NFL game in person.",
+      "content": "As part of the NFL UK’s “Discovering Football” feature, which premiered Friday on the Premier League's YouTube channel, Bears Season Ticket Holder \"Big Keith\" Kinzler was selected to participate in a “fan exchange,” where an NFL fan travels to the UK to attend a Premier League match and a Premier League supporter visits the United States to watch an NFL game in person.",
+      "scrapedAt": "2026-12-12T05:31:03.761Z"
+    },
+    {
+      "id": "7dd0d718aeb51da7",
+      "title": "Un abonado de los Bears, protagonista del reportaje \"Discovering Football\" de la Premier League",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/un-abonado-de-los-bears-protagonista-del-reportaje-discovering-football-de-la-premier-league",
+      "publishedAt": "2026-12-11T16:29:00.000Z",
+      "excerpt": "El reportaje “Discovering Football” de NFL UK se estrenó el viernes en los canales de YouTube de la NFL y de la Premier League. Como parte de él, Keith Kinzler fue elegido para un “intercambio de aficionados”: un fan de la NFL viaja al Reino Unido a ver un partido de la Premier, y un seguidor de la Premier visita Estados Unidos para ver un partido de la NFL en directo.",
+      "content": "El reportaje “Discovering Football” de NFL UK se estrenó el viernes en los canales de YouTube de la NFL y de la Premier League. Como parte de él, Keith Kinzler fue elegido para un “intercambio de aficionados”: un fan de la NFL viaja al Reino Unido a ver un partido de la Premier, y un seguidor de la Premier visita Estados Unidos para ver un partido de la NFL en directo.",
+      "scrapedAt": "2026-12-12T05:31:03.761Z"
+    },
+    {
+      "id": "fc1935d5f74872f7",
+      "title": "Stephen A.: 'I believe in Caleb Williams against anybody'",
+      "author": null,
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/video/clip/_/id/50752235/believe-caleb-williams-anybody",
+      "publishedAt": "2026-12-11T15:51:52Z",
+      "excerpt": "Stephen A.: 'I believe in Caleb Williams against anybody'",
+      "content": "Stephen A.: 'I believe in Caleb Williams against anybody'",
+      "scrapedAt": "2026-12-12T05:31:00.671Z"
+    },
+    {
+      "id": "c10c4143be21c1e1",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "author": "ESPN",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+      "publishedAt": "2026-12-11T14:05:46Z",
+      "excerpt": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "content": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "scrapedAt": "2026-12-12T05:31:00.671Z"
     },
     {
       "id": "2314365724c741f7",
@@ -7689,6 +7700,50 @@
       "excerpt": null,
       "content": "",
       "scrapedAt": "2026-12-11T05:34:16.950Z"
+    },
+    {
+      "id": "5ab4bf65d8bfcf19",
+      "title": "Indiana officials to meet Wednesday on Chicago Bears stadium effort",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/11/indiana-officials-to-meet-wednesday-on-chicago-bears-stadium-effort/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-12T05:31:04.668Z"
+    },
+    {
+      "id": "670567d3db44b1cb",
+      "title": "Arlington Heights official who oversees Bears planning efforts gets raise and contract extension",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/11/arlington-heights-official-who-oversees-bears-planning-efforts-gets-raise-and-contract-extension/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-12T05:31:04.668Z"
+    },
+    {
+      "id": "4219af98c1433bcb",
+      "title": "5 things to watch in the Chicago Bears-Miami Dolphins game — plus our Week 14 predictions",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/11/chicago-bears-miami-dolphins-week-14-predictions/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-12T05:31:04.668Z"
+    },
+    {
+      "id": "1b6ce8ef53752738",
+      "title": "Minnesota Vikings survive New England Patriots 10-9 despite 3 Kirk Cousins turnovers",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/10/minnesota-vikings-new-england-patriots-score/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-12T05:31:04.669Z"
     }
   ]
 }
