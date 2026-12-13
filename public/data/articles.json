@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-12T05:31:07.758Z",
+  "lastUpdated": "2026-12-13T04:06:12.774Z",
   "articles": [
-    {
-      "id": "3ba4704d3220d9d7",
-      "title": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
-      "author": "Ben Solak",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
-      "publishedAt": "2026-12-12T00:08:56Z",
-      "excerpt": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
-      "content": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
-      "scrapedAt": "2026-12-12T05:31:00.671Z"
-    },
     {
       "id": "1482438e61c773ad",
       "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
       "author": "Anthony Gharib",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-      "publishedAt": "2026-12-11T21:34:16Z",
+      "publishedAt": "2026-12-12T20:47:26Z",
       "excerpt": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
       "content": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "scrapedAt": "2026-12-12T05:31:00.671Z"
+      "scrapedAt": "2026-12-13T04:06:03.009Z"
+    },
+    {
+      "id": "07762db77d801458",
+      "title": "Game Preview: Bears at Dolphins | 2026 Week 14",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/game-preview-bears-dolphins-2026-week-14",
+      "publishedAt": "2026-12-12T17:45:00.000Z",
+      "excerpt": "The Bears will seek their eighth straight win and look to improve to 11-2 Sunday when they visit the Dolphins in Miami.",
+      "content": "The Bears will seek their eighth straight win and look to improve to 11-2 Sunday when they visit the Dolphins in Miami.",
+      "scrapedAt": "2026-12-13T04:06:05.637Z"
     },
     {
       "id": "a945de9091c3de5c",
@@ -29,65 +29,32 @@
       "author": "Courtney Cronin",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-      "publishedAt": "2026-12-11T20:55:59Z",
+      "publishedAt": "2026-12-12T13:16:07Z",
       "excerpt": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
       "content": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
-      "scrapedAt": "2026-12-12T05:31:00.671Z"
+      "scrapedAt": "2026-12-13T04:06:03.009Z"
     },
     {
-      "id": "23a5e1e762723bce",
-      "title": "Injury Update: Kyler Gordon set to return vs. Dolphins",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/injury-update-kyler-gordon-set-to-return-vs-dolphins",
-      "publishedAt": "2026-12-11T20:34:01.000Z",
-      "excerpt": "Bears nickel back Kyler Gordon is expected to return to the field for this Sunday’s game in Miami after missing the past three contests with a shoulder injury he sustained Nov. 8 against the Buccaneers.",
-      "content": "Bears nickel back Kyler Gordon is expected to return to the field for this Sunday’s game in Miami after missing the past three contests with a shoulder injury he sustained Nov. 8 against the Buccaneers.",
-      "scrapedAt": "2026-12-12T05:31:03.761Z"
-    },
-    {
-      "id": "ecb14722a8ffadde",
-      "title": "Bears Season Ticket Holder highlighted in Premier League's 'Discovering Football' feature",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/bears-season-ticket-holder-highlighted-in-premier-league-s-discovering-football-feature",
-      "publishedAt": "2026-12-11T16:30:00.000Z",
-      "excerpt": "As part of the NFL UK’s “Discovering Football” feature, which premiered Friday on the Premier League's YouTube channel, Bears Season Ticket Holder \"Big Keith\" Kinzler was selected to participate in a “fan exchange,” where an NFL fan travels to the UK to attend a Premier League match and a Premier League supporter visits the United States to watch an NFL game in person.",
-      "content": "As part of the NFL UK’s “Discovering Football” feature, which premiered Friday on the Premier League's YouTube channel, Bears Season Ticket Holder \"Big Keith\" Kinzler was selected to participate in a “fan exchange,” where an NFL fan travels to the UK to attend a Premier League match and a Premier League supporter visits the United States to watch an NFL game in person.",
-      "scrapedAt": "2026-12-12T05:31:03.761Z"
-    },
-    {
-      "id": "7dd0d718aeb51da7",
-      "title": "Un abonado de los Bears, protagonista del reportaje \"Discovering Football\" de la Premier League",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/un-abonado-de-los-bears-protagonista-del-reportaje-discovering-football-de-la-premier-league",
-      "publishedAt": "2026-12-11T16:29:00.000Z",
-      "excerpt": "El reportaje “Discovering Football” de NFL UK se estrenó el viernes en los canales de YouTube de la NFL y de la Premier League. Como parte de él, Keith Kinzler fue elegido para un “intercambio de aficionados”: un fan de la NFL viaja al Reino Unido a ver un partido de la Premier, y un seguidor de la Premier visita Estados Unidos para ver un partido de la NFL en directo.",
-      "content": "El reportaje “Discovering Football” de NFL UK se estrenó el viernes en los canales de YouTube de la NFL y de la Premier League. Como parte de él, Keith Kinzler fue elegido para un “intercambio de aficionados”: un fan de la NFL viaja al Reino Unido a ver un partido de la Premier, y un seguidor de la Premier visita Estados Unidos para ver un partido de la NFL en directo.",
-      "scrapedAt": "2026-12-12T05:31:03.761Z"
-    },
-    {
-      "id": "fc1935d5f74872f7",
-      "title": "Stephen A.: 'I believe in Caleb Williams against anybody'",
-      "author": null,
+      "id": "b43f3312164175cd",
+      "title": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense",
+      "author": "Courtney Cronin",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/video/clip/_/id/50752235/believe-caleb-williams-anybody",
-      "publishedAt": "2026-12-11T15:51:52Z",
-      "excerpt": "Stephen A.: 'I believe in Caleb Williams against anybody'",
-      "content": "Stephen A.: 'I believe in Caleb Williams against anybody'",
-      "scrapedAt": "2026-12-12T05:31:00.671Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50754946/rome-odunze-caleb-williams-bears-go-wr",
+      "publishedAt": "2026-12-12T12:14:36Z",
+      "excerpt": "The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
+      "content": "The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
+      "scrapedAt": "2026-12-13T04:06:03.009Z"
     },
     {
-      "id": "c10c4143be21c1e1",
-      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
-      "author": "ESPN",
+      "id": "d390397d1552f4fb",
+      "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
-      "publishedAt": "2026-12-11T14:05:46Z",
-      "excerpt": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
-      "content": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
-      "scrapedAt": "2026-12-12T05:31:00.671Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+      "publishedAt": "2026-12-12T11:40:38Z",
+      "excerpt": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
+      "content": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
+      "scrapedAt": "2026-12-13T04:06:03.009Z"
     },
     {
       "id": "2314365724c741f7",
@@ -7710,7 +7677,7 @@
       "publishedAt": null,
       "excerpt": null,
       "content": "",
-      "scrapedAt": "2026-12-12T05:31:04.668Z"
+      "scrapedAt": "2026-12-13T04:06:06.728Z"
     },
     {
       "id": "670567d3db44b1cb",
@@ -7744,6 +7711,39 @@
       "excerpt": null,
       "content": "",
       "scrapedAt": "2026-12-12T05:31:04.669Z"
+    },
+    {
+      "id": "dcbd553937e05dd5",
+      "title": "Column: Beyond stars Caleb Williams and Jeffery Simmons, roster depth fuels the Chicago Bears’ success",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/12/chicago-bears-role-players/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-13T04:06:06.727Z"
+    },
+    {
+      "id": "1e3af7ad0b619654",
+      "title": "Malik Muhammad II hasn’t forgotten his draft-day slide — and the Chicago Bears rookie CB is keeping a list",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/12/malik-muhammad-chicago-bears-starter/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-13T04:06:06.727Z"
+    },
+    {
+      "id": "7741a66b286769c2",
+      "title": "Today in Chicago History: Bears’ Gale Sayers scores 6 TDs against the 49ers at Wrigley Field",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/12/december-12-chicago-history/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-13T04:06:06.727Z"
     }
   ]
 }
