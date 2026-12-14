@@ -1,60 +1,148 @@
 {
-  "lastUpdated": "2026-12-13T04:06:12.774Z",
+  "lastUpdated": "2026-12-14T03:31:32.303Z",
   "articles": [
+    {
+      "id": "708f9d7b56a9b98d",
+      "title": "Bears vow to be better after sloppy victory vs. 1-win Dolphins",
+      "author": "Courtney Cronin",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50776778/bears-vow-better-sloppy-win-vs-one-win-dolphins",
+      "publishedAt": "2026-12-14T03:18:41Z",
+      "excerpt": "The Bears admitted they were far from their best in a narrow 29-23 victory over the one-win Dolphins but were ultimately satisfied to extend their league-best winning streak.",
+      "content": "The Bears admitted they were far from their best in a narrow 29-23 victory over the one-win Dolphins but were ultimately satisfied to extend their league-best winning streak.",
+      "scrapedAt": "2026-12-14T03:31:19.063Z"
+    },
+    {
+      "id": "742cd2cc2de9d9e7",
+      "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
+      "author": "NFL Nation",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+      "publishedAt": "2026-12-14T01:58:56Z",
+      "excerpt": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+      "content": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+      "scrapedAt": "2026-12-14T03:31:19.063Z"
+    },
+    {
+      "id": "f62e5fa992e71d8c",
+      "title": "By the Numbers: Bears' 29-23 win over Dolphins | 2026 Week 14",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/by-the-numbers-bears-29-23-win-over-dolphins-2026-week-14",
+      "publishedAt": "2026-12-14T01:10:49.000Z",
+      "excerpt": "Here are some notable numbers and stats from the Bears’ 29-23 win over the Dolphins Sunday in Miami.",
+      "content": "Here are some notable numbers and stats from the Bears’ 29-23 win over the Dolphins Sunday in Miami.",
+      "scrapedAt": "2026-12-14T03:31:24.987Z"
+    },
+    {
+      "id": "d443c83e6c55db9b",
+      "title": "Bears LB Devin Bush carted off field against Dolphins with knee injury",
+      "author": "Courtney Cronin",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50771895/bears-lb-devin-bush-carted-field-knee-injury",
+      "publishedAt": "2026-12-14T00:42:15Z",
+      "excerpt": "Bears linebacker Devin Bush was ruled out because of an injury to his right knee, one of several key injuries Chicago suffered Sunday.",
+      "content": "Bears linebacker Devin Bush was ruled out because of an injury to his right knee, one of several key injuries Chicago suffered Sunday.",
+      "scrapedAt": "2026-12-14T03:31:19.064Z"
+    },
+    {
+      "id": "cd8c283b2afac1c3",
+      "title": "NFL Week 14 arrivals: Christian Watson arrives to Bills-Packers in style",
+      "author": "ESPN Staff",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
+      "publishedAt": "2026-12-14T00:35:54Z",
+      "excerpt": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+      "content": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+      "scrapedAt": "2026-12-14T03:31:19.063Z"
+    },
+    {
+      "id": "3133bff8ce507cac",
+      "title": "'Give me that': How Luther Burden III and Caleb Williams turned a broken play, would-be sack into a 58-yard TD",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/give-me-that-how-luther-burden-iii-and-caleb-williams-turned-a-would-be-sack-broken-play-into-a-58-yard-td",
+      "publishedAt": "2026-12-13T23:41:53.000Z",
+      "excerpt": "By now, Bears players are almost immune to the seemingly miraculous weekly moments that come from quarterback Caleb Williams' ability to create positive plays under duress. On Sunday against the Dolphins, receiver Luther Burden III got in on the fun, turning a tipped ball that Williams was trying to throw out of bounds into a 58-yard touchdown.",
+      "content": "By now, Bears players are almost immune to the seemingly miraculous weekly moments that come from quarterback Caleb Williams' ability to create positive plays under duress. On Sunday against the Dolphins, receiver Luther Burden III got in on the fun, turning a tipped ball that Williams was trying to throw out of bounds into a 58-yard touchdown.",
+      "scrapedAt": "2026-12-14T03:31:24.987Z"
+    },
+    {
+      "id": "66030a5b4f4969b3",
+      "title": "Williams' highlight-reel TD pass helps Bears hold off Dolphins 29-23 and extend win streak to 8",
+      "author": null,
+      "source": "ESPN",
+      "sourceUrl": "http://www.espn.com/nfl/recap?gameId=401873111",
+      "publishedAt": "2026-12-13T22:18:44Z",
+      "excerpt": "— For the Chicago Bears, it might have been the play of the year.",
+      "content": "— For the Chicago Bears, it might have been the play of the year.",
+      "scrapedAt": "2026-12-14T03:31:19.064Z"
+    },
+    {
+      "id": "97874d3b0ff5d295",
+      "title": "Game Recap: Bears extend winning streak to eight with road victory in Miami",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/game-recap-bears-extend-winning-streak-to-eight-with-road-victory-miami",
+      "publishedAt": "2026-12-13T21:59:00.000Z",
+      "excerpt": "The Bears improved to 11-2 and increased their lead atop the NFC North to one game over the Vikings and Lions with their 29-23 victory over the Dolphins.",
+      "content": "The Bears improved to 11-2 and increased their lead atop the NFC North to one game over the Vikings and Lions with their 29-23 victory over the Dolphins.",
+      "scrapedAt": "2026-12-14T03:31:24.987Z"
+    },
+    {
+      "id": "8cbc7db8134fcabb",
+      "title": "Chicago Bears vs. Miami Dolphins: Game Highlight",
+      "author": null,
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/video/clip/_/id/50773390/game-highlight",
+      "publishedAt": "2026-12-13T21:56:32Z",
+      "excerpt": "Chicago Bears vs. Miami Dolphins: Game Highlight",
+      "content": "Chicago Bears vs. Miami Dolphins: Game Highlight",
+      "scrapedAt": "2026-12-14T03:31:19.064Z"
+    },
+    {
+      "id": "7a8c8ad13323958e",
+      "title": "Resumen del Partido: Bears amplían a ocho su racha ganadora con una victoria como visitantes en Miami",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/resumen-del-partido-bears-amplian-a-ocho-su-racha-ganadora-con-una-victoria-como-visitantes-en-miami",
+      "publishedAt": "2026-12-13T21:47:00.000Z",
+      "excerpt": "Los Bears (11-2) anotaron en sus primeras cinco series ofensivas, pero no pudieron despegarse de los insistentes Dolphins (1-12) hasta que Luther Burden III recuperó una patada corta con 1:12 por jugarse en el tiempo regular para asegurar la victoria por 29-23.",
+      "content": "Los Bears (11-2) anotaron en sus primeras cinco series ofensivas, pero no pudieron despegarse de los insistentes Dolphins (1-12) hasta que Luther Burden III recuperó una patada corta con 1:12 por jugarse en el tiempo regular para asegurar la victoria por 29-23.",
+      "scrapedAt": "2026-12-14T03:31:24.988Z"
+    },
     {
       "id": "1482438e61c773ad",
       "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
       "author": "Anthony Gharib",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-      "publishedAt": "2026-12-12T20:47:26Z",
+      "publishedAt": "2026-12-13T18:03:44Z",
       "excerpt": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
       "content": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "scrapedAt": "2026-12-13T04:06:03.009Z"
+      "scrapedAt": "2026-12-14T03:31:19.064Z"
     },
     {
-      "id": "07762db77d801458",
-      "title": "Game Preview: Bears at Dolphins | 2026 Week 14",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/game-preview-bears-dolphins-2026-week-14",
-      "publishedAt": "2026-12-12T17:45:00.000Z",
-      "excerpt": "The Bears will seek their eighth straight win and look to improve to 11-2 Sunday when they visit the Dolphins in Miami.",
-      "content": "The Bears will seek their eighth straight win and look to improve to 11-2 Sunday when they visit the Dolphins in Miami.",
-      "scrapedAt": "2026-12-13T04:06:05.637Z"
-    },
-    {
-      "id": "a945de9091c3de5c",
-      "title": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
-      "author": "Courtney Cronin",
+      "id": "a359ec97757b3fb5",
+      "title": "Bears RB D'Andre Swift (knee) inactive vs. Dolphins",
+      "author": "Ian Rapoport and Adam Schefter",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-      "publishedAt": "2026-12-12T13:16:07Z",
-      "excerpt": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
-      "content": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
-      "scrapedAt": "2026-12-13T04:06:03.009Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
+      "publishedAt": "2026-12-13T16:46:11Z",
+      "excerpt": "Bears running back D'Andre Swift will miss Sunday's game with a knee injury.",
+      "content": "Bears running back D'Andre Swift will miss Sunday's game with a knee injury.",
+      "scrapedAt": "2026-12-14T03:31:19.064Z"
     },
     {
-      "id": "b43f3312164175cd",
-      "title": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense",
-      "author": "Courtney Cronin",
+      "id": "891eed42170cd69e",
+      "title": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+      "author": "ESPN staff",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50754946/rome-odunze-caleb-williams-bears-go-wr",
-      "publishedAt": "2026-12-12T12:14:36Z",
-      "excerpt": "The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
-      "content": "The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
-      "scrapedAt": "2026-12-13T04:06:03.009Z"
-    },
-    {
-      "id": "d390397d1552f4fb",
-      "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-      "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-      "publishedAt": "2026-12-12T11:40:38Z",
-      "excerpt": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
-      "content": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
-      "scrapedAt": "2026-12-13T04:06:03.009Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
+      "publishedAt": "2026-12-13T16:36:27Z",
+      "excerpt": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
+      "content": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
+      "scrapedAt": "2026-12-14T03:31:19.064Z"
     },
     {
       "id": "2314365724c741f7",
@@ -7744,6 +7832,50 @@
       "excerpt": null,
       "content": "",
       "scrapedAt": "2026-12-13T04:06:06.727Z"
+    },
+    {
+      "id": "626aab48d1f0608c",
+      "title": "‘Unbelievable’: Luther Burden III’s wild 58-yard TD catch helps the Chicago Bears overcome spotty offense",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/13/chicago-bears-luther-burden-offense/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-14T03:31:26.185Z"
+    },
+    {
+      "id": "0909e74fcdd49423",
+      "title": "‘Find a way’: Chicago Bears defense overcomes key injuries and costly penalties to help seal 8th straight win",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/13/chicago-bears-defense-injuries/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-14T03:31:26.185Z"
+    },
+    {
+      "id": "490822bc97d884f0",
+      "title": "NFC North: Detroit Lions beat the Tennessee Titans 31-24",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/13/nfc-north-detroit-lions-green-bay-packers-3/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-14T03:31:26.185Z"
+    },
+    {
+      "id": "2c647d7a715fbff3",
+      "title": "Palatine mayor hopes to work with Arlington Heights on Bears stadium deal",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/13/palatine-mayor-hopes-to-work-with-arlington-heights-on-bears-stadium-deal/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-14T03:31:26.185Z"
     }
   ]
 }
