@@ -1,38 +1,49 @@
 {
-  "lastUpdated": "2026-12-26T17:30:34.264Z",
+  "lastUpdated": "2026-12-27T17:54:20.966Z",
   "articles": [
     {
-      "id": "1b3b6930e4c80205",
-      "title": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
-      "author": "Rob Demovsky and Courtney Cronin",
+      "id": "3cc3240f465b4c7f",
+      "title": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+      "author": "Adam Schefter",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
-      "publishedAt": "2026-12-26T16:28:17Z",
-      "excerpt": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
-      "content": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+      "publishedAt": "2026-12-27T16:48:56Z",
+      "excerpt": "The upcoming offseason could be the busiest in NFL history in terms of quarterback movement.",
+      "content": "The upcoming offseason could be the busiest in NFL history in terms of quarterback movement.",
+      "scrapedAt": "2026-12-27T17:54:08.456Z"
     },
     {
-      "id": "ef2afe73fb6e10fa",
-      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "id": "fe402b3e22f24a37",
+      "title": "Cold weather, bold fashion: Geno Smith leads NFL Week 16 arrivals",
+      "author": "ESPN Staff",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "publishedAt": "2026-12-27T16:34:31Z",
+      "excerpt": "NFL players set the tone in Week 16 by arriving in style.",
+      "content": "NFL players set the tone in Week 16 by arriving in style.",
+      "scrapedAt": "2026-12-27T17:54:08.455Z"
+    },
+    {
+      "id": "6ad2ccd39248335c",
+      "title": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
       "author": null,
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "publishedAt": "2026-12-26T13:19:06Z",
-      "excerpt": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "content": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
+      "sourceUrl": "https://www.espn.com/video/clip/_/id/50891495/bears-cautiously-optimistic-kyle-monangai-return-playoffs",
+      "publishedAt": "2026-12-27T15:39:31Z",
+      "excerpt": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
+      "content": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
+      "scrapedAt": "2026-12-27T17:54:08.456Z"
     },
     {
-      "id": "8018e47ecb65842f",
-      "title": "Bears clinch playoff berth with wild win over Packers",
-      "author": "Courtney Cronin and Rob Demovsky",
+      "id": "71e6f43063685114",
+      "title": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+      "author": null,
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
-      "publishedAt": "2026-12-26T11:37:27Z",
-      "excerpt": "The Bears took an early lead but had to hold on by denying a 2-point conversion attempt.",
-      "content": "The Bears took an early lead but had to hold on by denying a 2-point conversion attempt.",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
+      "publishedAt": "2026-12-27T15:32:06Z",
+      "excerpt": "Kyle Monangai's ACL is intact and there is no meniscus damage in the Bears RB's injured left knee, sources told NFL Network.",
+      "content": "Kyle Monangai's ACL is intact and there is no meniscus damage in the Bears RB's injured left knee, sources told NFL Network.",
+      "scrapedAt": "2026-12-27T17:54:08.456Z"
     },
     {
       "id": "aa8d0aec4eb30b2a",
@@ -40,164 +51,21 @@
       "author": "NFL Nation",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-      "publishedAt": "2026-12-26T04:34:52Z",
+      "publishedAt": "2026-12-27T15:16:54Z",
       "excerpt": "Check here for top moments and TDs from Week 16.",
       "content": "Check here for top moments and TDs from Week 16.",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
+      "scrapedAt": "2026-12-27T17:54:08.456Z"
     },
     {
-      "id": "71970c0f54762f34",
-      "title": "NFL Christmas Day, Week 16 predictions: Upsets, stat lines, TD scorers, more",
-      "author": "Matt Bowen, Pamela Maldonado, Ben Solak and Seth Walder",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
-      "publishedAt": "2026-12-26T03:40:13Z",
-      "excerpt": "Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
-      "content": "Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
-      "scrapedAt": "2026-12-26T17:30:22.147Z"
-    },
-    {
-      "id": "853701c382e9db5e",
-      "title": "Bears clinch playoff berth with Christmas Day win",
+      "id": "ef2afe73fb6e10fa",
+      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
       "author": null,
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/video/clip/_/id/50881646/bears-clinch-playoff-berth-christmas-day-win",
-      "publishedAt": "2026-12-26T02:44:39Z",
-      "excerpt": "Courtney Cronin reports on the Bears after their 21-19 win over the Packers.",
-      "content": "Courtney Cronin reports on the Bears after their 21-19 win over the Packers.",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
-    },
-    {
-      "id": "1e59584ceacc8059",
-      "title": "Packers not happy with calls, mistakes after loss to Bears",
-      "author": "Rob Demovsky",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney",
-      "publishedAt": "2026-12-26T02:21:29Z",
-      "excerpt": "The loss put the Packers on the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-      "content": "The loss put the Packers on the brink of being eliminated from the playoffs, and it gave them a lot to lament.",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
-    },
-    {
-      "id": "24d6b8d10e553fde",
-      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-      "author": "Anthony Gharib",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
-      "publishedAt": "2026-12-26T01:58:35Z",
-      "excerpt": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "content": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
-    },
-    {
-      "id": "6dcda750ced15510",
-      "title": "By the Numbers: Bears' Christmas Day victory over Packers",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/by-the-numbers-bears-christmas-day-victory-over-packers",
-      "publishedAt": "2026-12-26T01:34:10.000Z",
-      "excerpt": "Here are some notable numbers and stats from the Bears’ 21-19 win over the Packers Christmas Day at Soldier Field.",
-      "content": "Here are some notable numbers and stats from the Bears’ 21-19 win over the Packers Christmas Day at Soldier Field.",
-      "scrapedAt": "2026-12-26T17:30:28.384Z"
-    },
-    {
-      "id": "c1c78c45a7f2ca4f",
-      "title": "Bears center Logan Jones draws praise after first NFL start",
-      "author": "Courtney Cronin",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
-      "publishedAt": "2026-12-26T01:22:04Z",
-      "excerpt": "Bears rookie center Logan Jones replaced veteran Garrett Bradbury in the lineup and started his first NFL game against the Packers on Friday.",
-      "content": "Bears rookie center Logan Jones replaced veteran Garrett Bradbury in the lineup and started his first NFL game against the Packers on Friday.",
-      "scrapedAt": "2026-12-26T17:30:22.147Z"
-    },
-    {
-      "id": "fae5fd62cba42bc7",
-      "title": "Bears safeties Cam Lewis, Dillon Thieneman secure INTs in return from injuries during Christmas Day victory",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/bears-safeties-cam-lewis-dillon-thieneman-secure-ints-return-from-injuries-during-christmas-day-victory",
-      "publishedAt": "2026-12-26T01:11:35.000Z",
-      "excerpt": "Ahead of their Christmas Day matchup against the rival Packers, coach Ben Johnson said that the Bears would “need some guys to spark us,\" and safeties Cam Lewis and Dillon Thieneman both stepped up despite battling injuries on a short week.",
-      "content": "Ahead of their Christmas Day matchup against the rival Packers, coach Ben Johnson said that the Bears would “need some guys to spark us,\" and safeties Cam Lewis and Dillon Thieneman both stepped up despite battling injuries on a short week.",
-      "scrapedAt": "2026-12-26T17:30:28.385Z"
-    },
-    {
-      "id": "cf6f4b2dbf71dcd5",
-      "title": "Bears clinch second straight playoff berth",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/bears-clinch-second-straight-playoff-berth-2026",
-      "publishedAt": "2026-12-26T01:09:00.000Z",
-      "excerpt": "With a 21-19 win over the Packers Christmas Day at Soldier Field, the Bears clinched a berth in the NFC playoffs for the second straight season.",
-      "content": "With a 21-19 win over the Packers Christmas Day at Soldier Field, the Bears clinched a berth in the NFC playoffs for the second straight season.",
-      "scrapedAt": "2026-12-26T17:30:28.385Z"
-    },
-    {
-      "id": "b4f2087ad9e6bbc6",
-      "title": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot",
-      "author": null,
-      "source": "ESPN",
-      "sourceUrl": "http://www.espn.com/nfl/recap?gameId=401873141",
-      "publishedAt": "2026-12-26T01:02:32Z",
-      "excerpt": "— Caleb Williams and the Chicago Bears are going to the playoffs for the second straight year. And they want more.",
-      "content": "— Caleb Williams and the Chicago Bears are going to the playoffs for the second straight year. And they want more.",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
-    },
-    {
-      "id": "fe402b3e22f24a37",
-      "title": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
-      "author": "ESPN Staff",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-      "publishedAt": "2026-12-25T23:39:44Z",
-      "excerpt": "NFL players set the tone in Week 16 by arriving in style.",
-      "content": "NFL players set the tone in Week 16 by arriving in style.",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
-    },
-    {
-      "id": "5d891132c4c854ef",
-      "title": "Zaire Franklin defends himself after Kyle Monangai's injury",
-      "author": null,
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/video/clip/_/id/50880246/zaire-franklin-defends-kyle-monangai-injury",
-      "publishedAt": "2026-12-25T22:47:15Z",
-      "excerpt": "Zaire Franklin defends himself after Kyle Monangai's injury",
-      "content": "Zaire Franklin defends himself after Kyle Monangai's injury",
-      "scrapedAt": "2026-12-26T17:30:22.146Z"
-    },
-    {
-      "id": "fa91b68e9cfa919d",
-      "title": "Game Recap: Bears take down Packers in Christmas Day showdown",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/game-recap-bears-take-down-packers-in-christmas-day-showdown",
-      "publishedAt": "2026-12-25T21:59:00.000Z",
-      "excerpt": "The Bears didn’t need to stage a wild fourth-quarter rally like the ones last season that lifted them to stunning regular season and playoff wins over the Packers. With their neighbors to the north making a Christmas Day visit to Soldier Field, the Bears instead required two plays late in the game to preserve a 21-19 win — and two of their linebackers delivered in the clutch.",
-      "content": "The Bears didn’t need to stage a wild fourth-quarter rally like the ones last season that lifted them to stunning regular season and playoff wins over the Packers. With their neighbors to the north making a Christmas Day visit to Soldier Field, the Bears instead required two plays late in the game to preserve a 21-19 win — and two of their linebackers delivered in the clutch.",
-      "scrapedAt": "2026-12-26T17:30:28.386Z"
-    },
-    {
-      "id": "a8c281cb7bb9a860",
-      "title": "Resumen del partido: los Bears vencen a los Packers en el duelo del Día de Navidad",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/resumen-del-partido-los-bears-vencen-los-packers-en-el-duelo-del-dia-de-navidad",
-      "publishedAt": "2026-12-25T21:47:00.000Z",
-      "excerpt": "Los Bears no necesitaron una remontada loca en el cuarto periodo como las de la temporada pasada, que los llevaron a sorprendentes victorias en la temporada regular y en los playoffs sobre los Packers. Con sus vecinos del norte de visita en Soldier Field el Día de Navidad, los Bears en cambio necesitaron dos jugadas al final del partido para preservar una victoria por 21-19, y dos de sus apoyadore",
-      "content": "Los Bears no necesitaron una remontada loca en el cuarto periodo como las de la temporada pasada, que los llevaron a sorprendentes victorias en la temporada regular y en los playoffs sobre los Packers. Con sus vecinos del norte de visita en Soldier Field el Día de Navidad, los Bears en cambio necesitaron dos jugadas al final del partido para preservar una victoria por 21-19, y dos de sus apoyadore",
-      "scrapedAt": "2026-12-26T17:30:28.386Z"
-    },
-    {
-      "id": "177ad683436b3916",
-      "title": "Green Bay Packers vs. Chicago Bears Game Highlights",
-      "author": null,
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
-      "publishedAt": "2026-12-25T21:20:19Z",
-      "excerpt": "Green Bay Packers vs. Chicago Bears Game Highlights",
-      "content": "Green Bay Packers vs. Chicago Bears Game Highlights",
-      "scrapedAt": "2026-12-26T17:30:22.147Z"
+      "sourceUrl": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "publishedAt": "2026-12-27T13:20:33Z",
+      "excerpt": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "content": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "scrapedAt": "2026-12-27T17:54:08.456Z"
     },
     {
       "id": "18a160918d2accda",
@@ -205,21 +73,32 @@
       "author": null,
       "source": "Chicago Bears Official",
       "sourceUrl": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division",
-      "publishedAt": "2026-12-25T19:58:00.000Z",
-      "excerpt": "With a win over the Packers Christmas Day at Soldier Field, the Bears clinched a berth in the NFC playoffs for the second straight season.",
-      "content": "With a win over the Packers Christmas Day at Soldier Field, the Bears clinched a berth in the NFC playoffs for the second straight season.",
-      "scrapedAt": "2026-12-26T17:30:28.387Z"
+      "publishedAt": "2026-12-27T04:49:00.000Z",
+      "excerpt": "The Bears can win their second straight NFC North title with a win over the Lions next Sunday at Soldier Field.",
+      "content": "The Bears can win their second straight NFC North title with a win over the Lions next Sunday at Soldier Field.",
+      "scrapedAt": "2026-12-27T17:54:13.617Z"
     },
     {
-      "id": "deac8ff2c9a0d086",
-      "title": "What do Steelers expect Will Howard to bring to offense?",
-      "author": null,
+      "id": "0560eb5ba6a211ef",
+      "title": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+      "author": "ESPN",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/video/clip/_/id/50878645/what-do-steelers-expect-howard-bring-offense",
-      "publishedAt": "2026-12-25T16:09:09Z",
-      "excerpt": "Brooke Pryor details what the Steelers expect Will Howard to bring to the offense as the starter.",
-      "content": "Brooke Pryor details what the Steelers expect Will Howard to bring to the offense as the starter.",
-      "scrapedAt": "2026-12-26T17:30:22.147Z"
+      "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals",
+      "publishedAt": "2026-12-26T17:55:41Z",
+      "excerpt": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+      "content": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+      "scrapedAt": "2026-12-27T17:54:08.456Z"
+    },
+    {
+      "id": "1b3b6930e4c80205",
+      "title": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+      "author": "Rob Demovsky and Courtney Cronin",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+      "publishedAt": "2026-12-26T17:41:42Z",
+      "excerpt": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+      "content": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+      "scrapedAt": "2026-12-27T17:54:08.456Z"
     },
     {
       "id": "2314365724c741f7",
@@ -8437,6 +8316,50 @@
       "excerpt": null,
       "content": "",
       "scrapedAt": "2026-12-26T17:30:29.646Z"
+    },
+    {
+      "id": "584fc8c3b58879b4",
+      "title": "Jeffery Simmons and battered Chicago Bears defense make clutch plays in win — but bigger NFC North tests await",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/27/chicago-bears-defense-nfc-north-tests/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-27T17:54:14.973Z"
+    },
+    {
+      "id": "983aea64ef01d09b",
+      "title": "Column: Predicting sports trends in 2027, from the Chicago Bears stadium saga to the death of pickleball",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/27/sports-predictions-2027-chicago-bears/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-27T17:54:14.973Z"
+    },
+    {
+      "id": "fbf078ebab0d5fa8",
+      "title": "Chicago mayoral candidates’ stances on Bears stadium reflect shifting public sentiment",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/27/chicago-mayoral-candidates-bears-stadium/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-27T17:54:14.973Z"
+    },
+    {
+      "id": "7c44be767d33829a",
+      "title": "Today in Chicago History: Bears select Mike Ditka with the No. 5 pick in the NFL draft",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/27/december-27-chicago-history/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-27T17:54:14.974Z"
     }
   ]
 }
