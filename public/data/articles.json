@@ -1,60 +1,71 @@
 {
-  "lastUpdated": "2026-12-29T19:45:53.528Z",
+  "lastUpdated": "2026-12-30T23:37:30.788Z",
   "articles": [
     {
-      "id": "4b8981c3f3667e5f",
-      "title": "Monsters Across the Pond: How the Bears are using girls flag football to change lives in the UK",
+      "id": "12f32e0cc5b245d0",
+      "title": "Why Lions fans are voting for Bears QB Caleb Williams for the Pro Bowl",
+      "author": "Eric Woodyard and Courtney Cronin",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
+      "publishedAt": "2026-12-30T21:48:23Z",
+      "excerpt": "Lions fans have a sneaky strategy to make the Bears signal-caller a first-ballot Pro Bowler.",
+      "content": "Lions fans have a sneaky strategy to make the Bears signal-caller a first-ballot Pro Bowler.",
+      "scrapedAt": "2026-12-30T23:37:19.799Z"
+    },
+    {
+      "id": "d552fd9bc9550376",
+      "title": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+      "author": null,
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
+      "publishedAt": "2026-12-30T20:33:16Z",
+      "excerpt": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
+      "content": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
+      "scrapedAt": "2026-12-30T23:37:19.799Z"
+    },
+    {
+      "id": "f1ac140f6307ebe8",
+      "title": "Why Mad Dog has more questions about about the Bears than the Lions",
+      "author": null,
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/video/clip/_/id/50920497/why-mad-dog-more-questions-bears-lions",
+      "publishedAt": "2026-12-30T16:36:12Z",
+      "excerpt": "Why Mad Dog has more questions about about the Bears than the Lions",
+      "content": "Why Mad Dog has more questions about about the Bears than the Lions",
+      "scrapedAt": "2026-12-30T23:37:19.799Z"
+    },
+    {
+      "id": "8ba78864e4d7e894",
+      "title": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+      "author": "Jeremy Fowler and Dan Graziano",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+      "publishedAt": "2026-12-30T16:30:00Z",
+      "excerpt": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+      "content": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+      "scrapedAt": "2026-12-30T23:37:19.799Z"
+    },
+    {
+      "id": "155c2d4f74fe83b7",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "author": "Sarah Barshop",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "publishedAt": "2026-12-30T15:13:01Z",
+      "excerpt": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "content": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "scrapedAt": "2026-12-30T23:37:19.799Z"
+    },
+    {
+      "id": "1a9a6219cf5a36fd",
+      "title": "How to watch, listen to, stream Bears-Lions Week 17 game",
       "author": null,
       "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/monsters-across-the-pond-how-the-bears-are-using-girls-flag-football-to-change-lives-in-the-uk",
-      "publishedAt": "2026-12-29T19:37:00.000Z",
-      "excerpt": "The Chicago Bears on Monday premiered the first-ever international episode of the club’s award-winning in-house production, 1920 Football Drive: Monsters Across the Pond, which details the club’s presence in the United Kingdom. While on their UK summer tour, ChicagoBears.com spoke with high school girls flag football players Izzy Olerenshaw and twins Alisha and Natasha Jesani to showcase how the o",
-      "content": "The Chicago Bears on Monday premiered the first-ever international episode of the club’s award-winning in-house production, 1920 Football Drive: Monsters Across the Pond, which details the club’s presence in the United Kingdom. While on their UK summer tour, ChicagoBears.com spoke with high school girls flag football players Izzy Olerenshaw and twins Alisha and Natasha Jesani to showcase how the o",
-      "scrapedAt": "2026-12-29T19:45:43.453Z"
-    },
-    {
-      "id": "dfb37b2842001bd2",
-      "title": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
-      "author": "ESPN staff",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17",
-      "publishedAt": "2026-12-29T19:19:07Z",
-      "excerpt": "It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen.",
-      "content": "It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen.",
-      "scrapedAt": "2026-12-29T19:45:37.716Z"
-    },
-    {
-      "id": "301ae7e077c675b3",
-      "title": "Jeff Saturday gives the Lions the edge over the Bears",
-      "author": null,
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/video/clip/_/id/50910336/jeff-saturday-gives-lions-edge-bears",
-      "publishedAt": "2026-12-29T16:35:03Z",
-      "excerpt": "Jeff Saturday gives the Lions the edge over the Bears",
-      "content": "Jeff Saturday gives the Lions the edge over the Bears",
-      "scrapedAt": "2026-12-29T19:45:37.716Z"
-    },
-    {
-      "id": "607685df7b08ebe4",
-      "title": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more",
-      "author": "Ben Solak",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
-      "publishedAt": "2026-12-29T16:02:37Z",
-      "excerpt": "Let's kick off Week 17 with takes on impressive seasons from Brock Bowers and Jeffery Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
-      "content": "Let's kick off Week 17 with takes on impressive seasons from Brock Bowers and Jeffery Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
-      "scrapedAt": "2026-12-29T19:45:37.717Z"
-    },
-    {
-      "id": "01f6b290f497b92a",
-      "title": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
-      "author": "NFL Nation",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
-      "publishedAt": "2026-12-29T15:52:36Z",
-      "excerpt": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
-      "content": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
-      "scrapedAt": "2026-12-29T19:45:37.717Z"
+      "sourceUrl": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-detroit-lions-2026-week-17-listen-stream-tv-radio-football-online-nfl",
+      "publishedAt": "2026-12-30T14:27:00.000Z",
+      "excerpt": "Here's where to watch, listen to and stream the Bears' Week 17 matchup with the Detroit Lions, which kicks off at 3:25 p.m. CT Sunday, Jan. 3 at Soldier Field.",
+      "content": "Here's where to watch, listen to and stream the Bears' Week 17 matchup with the Detroit Lions, which kicks off at 3:25 p.m. CT Sunday, Jan. 3 at Soldier Field.",
+      "scrapedAt": "2026-12-30T23:37:24.828Z"
     },
     {
       "id": "8027e73b60ad2b68",
@@ -62,65 +73,43 @@
       "author": "ESPN",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
-      "publishedAt": "2026-12-29T15:18:17Z",
+      "publishedAt": "2026-12-30T14:22:43Z",
       "excerpt": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
       "content": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "scrapedAt": "2026-12-29T19:45:37.717Z"
+      "scrapedAt": "2026-12-30T23:37:19.799Z"
     },
     {
-      "id": "ef2afe73fb6e10fa",
-      "title": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
+      "id": "356a7136a3c95be6",
+      "title": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
       "author": null,
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "publishedAt": "2026-12-29T11:42:15Z",
-      "excerpt": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-      "content": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-      "scrapedAt": "2026-12-29T19:45:37.717Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
+      "publishedAt": "2026-12-30T11:53:42Z",
+      "excerpt": "Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday.",
+      "content": "Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday.",
+      "scrapedAt": "2026-12-30T23:37:19.799Z"
     },
     {
-      "id": "18a160918d2accda",
-      "title": "Chicago Bears up-to-date playoff scenarios",
+      "id": "64b4f1b40eac6a3b",
+      "title": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+      "author": "Courtney Cronin",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+      "publishedAt": "2026-12-30T05:50:00Z",
+      "excerpt": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
+      "content": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
+      "scrapedAt": "2026-12-30T23:37:19.799Z"
+    },
+    {
+      "id": "a2f12ac7562f0d31",
+      "title": "5 things that stood out to Bears coach Ben Johnson in Week 16 win",
       "author": null,
       "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division",
-      "publishedAt": "2026-12-29T04:23:00.000Z",
-      "excerpt": "With Detroit's 17-10 victory over the Giants Monday night, the winner of Sunday's Bears-Lions game at Soldier Field will capture the NFC North title.",
-      "content": "With Detroit's 17-10 victory over the Giants Monday night, the winner of Sunday's Bears-Lions game at Soldier Field will capture the NFC North title.",
-      "scrapedAt": "2026-12-29T19:45:43.454Z"
-    },
-    {
-      "id": "fe402b3e22f24a37",
-      "title": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
-      "author": "Cameron Wolfe",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-      "publishedAt": "2026-12-29T00:22:52Z",
-      "excerpt": "NFL players set the tone in Week 16 by arriving in style.",
-      "content": "NFL players set the tone in Week 16 by arriving in style.",
-      "scrapedAt": "2026-12-29T19:45:37.717Z"
-    },
-    {
-      "id": "b0bebb2b7cb8237e",
-      "title": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
-      "author": "Rob Demovsky",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury",
-      "publishedAt": "2026-12-28T23:57:42Z",
-      "excerpt": "Packers LB Zaire Franklin is expected to be fined, not suspended for his post-tackle actions that resulted in a knee injury for Bears RB Kyle Monangai, sources tell ESPN.",
-      "content": "Packers LB Zaire Franklin is expected to be fined, not suspended for his post-tackle actions that resulted in a knee injury for Bears RB Kyle Monangai, sources tell ESPN.",
-      "scrapedAt": "2026-12-29T19:45:37.717Z"
-    },
-    {
-      "id": "24d6b8d10e553fde",
-      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-      "author": "Anthony Gharib",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
-      "publishedAt": "2026-12-28T21:47:25Z",
-      "excerpt": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "content": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "scrapedAt": "2026-12-29T19:45:37.717Z"
+      "sourceUrl": "https://www.chicagobears.com/news/5-things-that-stood-out-to-bears-coach-ben-johnson-in-week-16-win-2026",
+      "publishedAt": "2026-12-29T23:40:58.000Z",
+      "excerpt": "After watching tape of the Bears’ 21-19 win over the Packers Christmas Day at Soldier Field, coach Ben Johnson spoke their ground-and-pound approach on offense, rookie safety Dillon Thieneman and more.",
+      "content": "After watching tape of the Bears’ 21-19 win over the Packers Christmas Day at Soldier Field, coach Ben Johnson spoke their ground-and-pound approach on offense, rookie safety Dillon Thieneman and more.",
+      "scrapedAt": "2026-12-30T23:37:24.829Z"
     },
     {
       "id": "2314365724c741f7",
@@ -8404,6 +8393,50 @@
       "excerpt": null,
       "content": "",
       "scrapedAt": "2026-12-28T22:10:16.043Z"
+    },
+    {
+      "id": "5bf3fd4b01bb82c4",
+      "title": "NFL fines Green Bay Packers LB Zaire Franklin for play that injured Kyle Monangai’s knee",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/30/nfl-fines-zaire-franklin-kyle-monangai-injury/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-30T23:37:26.256Z"
+    },
+    {
+      "id": "1b43d60e07d0fffe",
+      "title": "Coby Bryant ‘potentially’ ready for Chicago Bears debut, and nickel CB Clark Phillips III could return Sunday",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/30/chicago-bears-coby-bryant-clark-phillips/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-30T23:37:26.256Z"
+    },
+    {
+      "id": "4b2e3f3eae1a32f6",
+      "title": "Detroit Lions get ready for a Week 17 showdown against Chicago Bears on a short week — with more injuries",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/30/detroit-lions-injuries-week-17/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-30T23:37:26.256Z"
+    },
+    {
+      "id": "ace57bedacc4e79b",
+      "title": "Chicago Bears Q&A: What’s the plan in the backfield with Kyle Monangai out? When will Jeffery Simmons rest?",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/30/chicago-bears-mailbag-kyle-monangai-injury/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2026-12-30T23:37:26.256Z"
     }
   ]
 }
