@@ -1,82 +1,137 @@
 {
-  "lastUpdated": "2026-12-31T19:40:15.113Z",
+  "lastUpdated": "2027-01-01T19:37:20.455Z",
   "articles": [
     {
-      "id": "4e898d9b3c2f3add",
-      "title": "Ranking the 2026 NFL season's top 40 most important moments entering Week 17",
-      "author": "Bill Barnwell",
+      "id": "50dfc36eaf82c193",
+      "title": "Bears rookie TE Sam Roush out rest of regular season with lacerated kidney",
+      "author": "Courtney Cronin",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell",
-      "publishedAt": "2026-12-31T11:20:44Z",
-      "excerpt": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
-      "content": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
-      "scrapedAt": "2026-12-31T19:40:01.951Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50939292/lacerated-kidney-knocks-bears-rookie-te-roush-season",
+      "publishedAt": "2027-01-01T19:21:45Z",
+      "excerpt": "Bears rookie tight end Sam Roush will miss the remainder of the regular season after suffering and playing through a kidney laceration last week against the Packers.",
+      "content": "Bears rookie tight end Sam Roush will miss the remainder of the regular season after suffering and playing through a kidney laceration last week against the Packers.",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
     },
     {
-      "id": "12f32e0cc5b245d0",
-      "title": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-      "author": "Eric Woodyard and Courtney Cronin",
+      "id": "df070d6f2aa800fe",
+      "title": "'Doesn't get any better than this:' Bears-Lions roundtable: Key matchup, best bet, health checks",
+      "author": "Courtney Cronin and Eric Woodyard",
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
-      "publishedAt": "2026-12-31T05:05:37Z",
-      "excerpt": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-      "content": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-      "scrapedAt": "2026-12-31T19:40:01.952Z"
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting",
+      "publishedAt": "2027-01-01T18:56:09Z",
+      "excerpt": "The NFC North title is at stake when the Lions visit the Bears at Soldier Field. Our experts break it all down.",
+      "content": "The NFC North title is at stake when the Lions visit the Bears at Soldier Field. Our experts break it all down.",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
     },
     {
-      "id": "f596ef335045b980",
-      "title": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
-      "author": "NFL Nation",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
-      "publishedAt": "2026-12-31T04:07:14Z",
-      "excerpt": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
-      "content": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
-      "scrapedAt": "2026-12-31T19:40:01.952Z"
-    },
-    {
-      "id": "ded1d7f4c33ebb1a",
-      "title": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-      "author": "Michael Dirocco",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven",
-      "publishedAt": "2026-12-31T03:43:50Z",
-      "excerpt": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
-      "content": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
-      "scrapedAt": "2026-12-31T19:40:01.952Z"
-    },
-    {
-      "id": "b452500626096dd2",
-      "title": "Four Bears players selected to NFC Pro Bowl team",
+      "id": "c2da141c4fe32bbd",
+      "title": "Not satisfied with personal accolades, Jeffery Simmons driven to win a championship",
       "author": null,
       "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/four-bears-players-selected-to-nfc-pro-bowl-team-2027",
-      "publishedAt": "2026-12-31T03:00:00.000Z",
-      "excerpt": "Four Bears players have been named to the 2027 NFC Pro Bowl roster: quarterback Caleb Williams, left guard Joe Thuney, right tackle Darnell Wright and defensive tackle Jeffery Simmons.",
-      "content": "Four Bears players have been named to the 2027 NFC Pro Bowl roster: quarterback Caleb Williams, left guard Joe Thuney, right tackle Darnell Wright and defensive tackle Jeffery Simmons.",
-      "scrapedAt": "2026-12-31T19:40:05.298Z"
+      "sourceUrl": "https://www.chicagobears.com/news/not-satisfied-with-personal-accolades-jeffery-simmons-driven-to-win-a-championship",
+      "publishedAt": "2027-01-01T17:27:00.000Z",
+      "excerpt": "His talent is elite, but that’s not the only reason that Bears defensive tackle Jeffery Simmons is such a dominant force on the football field.",
+      "content": "His talent is elite, but that’s not the only reason that Bears defensive tackle Jeffery Simmons is such a dominant force on the football field.",
+      "scrapedAt": "2027-01-01T19:37:14.918Z"
     },
     {
-      "id": "a6813eda622fa7cb",
-      "title": "Caleb Williams gearing up to lead Bears into winner-take-all division showdown",
-      "author": null,
-      "source": "Chicago Bears Official",
-      "sourceUrl": "https://www.chicagobears.com/news/caleb-williams-gearing-up-to-lead-bears-into-winner-take-all-division-showdown",
-      "publishedAt": "2026-12-31T01:36:33.000Z",
-      "excerpt": "With Sunday’s battle against the Lions for the NFC North championship looming, Bears quarterback Caleb Williams knows exactly what is expected of him.",
-      "content": "With Sunday’s battle against the Lions for the NFC North championship looming, Bears quarterback Caleb Williams knows exactly what is expected of him.",
-      "scrapedAt": "2026-12-31T19:40:05.298Z"
+      "id": "294ebddcdb6f7803",
+      "title": "Week 17 betting preview: Analysis, best bets and touchdown predictions",
+      "author": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50931366/week-17-nfl-odds-best-bets-touchdown-predictions",
+      "publishedAt": "2027-01-01T14:19:37Z",
+      "excerpt": "Our experts dive into the odds and player props for Week 17 and offer their betting tips and favorite plays.",
+      "content": "Our experts dive into the odds and player props for Week 17 and offer their betting tips and favorite plays.",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
     },
     {
-      "id": "d552fd9bc9550376",
-      "title": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+      "id": "2b8b649d72e2eb9f",
+      "title": "NFL Week 17 preview: Picks, predictions, schedule, betting odds, key stats",
+      "author": "NFL Nation, Pamela Maldonado and Seth Walder",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026",
+      "publishedAt": "2027-01-01T13:15:16Z",
+      "excerpt": "Get ready for Lions-Bears, Giants-Cowboys, Seahawks-Panthers and more. We have picks, predictions and more for 15 remaining games this week.",
+      "content": "Get ready for Lions-Bears, Giants-Cowboys, Seahawks-Panthers and more. We have picks, predictions and more for 15 remaining games this week.",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
+    },
+    {
+      "id": "ef2afe73fb6e10fa",
+      "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
       "author": null,
       "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
-      "publishedAt": "2026-12-30T20:33:16Z",
-      "excerpt": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
-      "content": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
-      "scrapedAt": "2026-12-31T19:40:01.952Z"
+      "sourceUrl": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "publishedAt": "2027-01-01T04:53:18Z",
+      "excerpt": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "content": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
+    },
+    {
+      "id": "a2241dc7df537aff",
+      "title": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+      "author": "Anthony Gharib",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+      "publishedAt": "2027-01-01T02:33:15Z",
+      "excerpt": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+      "content": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
+    },
+    {
+      "id": "66823de1256e4d78",
+      "title": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
+      "author": "ESPN Staff",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
+      "publishedAt": "2026-12-31T23:30:55Z",
+      "excerpt": "NFL players set the tone in Week 17 by arriving in style.",
+      "content": "NFL players set the tone in Week 17 by arriving in style.",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
+    },
+    {
+      "id": "01423a689826b200",
+      "title": "Packers' Franklin hasn't heard from Monangai since reaching out",
+      "author": "Rob Demovsky",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
+      "publishedAt": "2026-12-31T23:22:03Z",
+      "excerpt": "Zaire Franklin said he reached out to Kyle Monangai shortly after last Friday's game to offer his best wishes and to explain his point of view on the highly scrutinized play where he grabbed the running back's leg.",
+      "content": "Zaire Franklin said he reached out to Kyle Monangai shortly after last Friday's game to offer his best wishes and to explain his point of view on the highly scrutinized play where he grabbed the running back's leg.",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
+    },
+    {
+      "id": "c0297f5082ae78cc",
+      "title": "Bears embracing opportunity to capture NFC North in battle with Lions",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/bears-embracing-opportunity-to-capture-nfc-north-in-battle-with-lions",
+      "publishedAt": "2026-12-31T22:51:50.000Z",
+      "excerpt": "The Bears have already punched their ticket to the playoffs, but they have their sights set higher heading into Sunday's NFC North title clash against the Lions at Soldier Field.",
+      "content": "The Bears have already punched their ticket to the playoffs, but they have their sights set higher heading into Sunday's NFC North title clash against the Lions at Soldier Field.",
+      "scrapedAt": "2027-01-01T19:37:14.919Z"
+    },
+    {
+      "id": "4d070595f071b261",
+      "title": "Bears WR Rome Odunze honored as 2026 Jeff Dickerson Good Guy Award recipient",
+      "author": null,
+      "source": "Chicago Bears Official",
+      "sourceUrl": "https://www.chicagobears.com/news/bears-wr-rome-odunze-honored-as-2026-jeff-dickerson-good-guy-award-recipient",
+      "publishedAt": "2026-12-31T21:56:13.000Z",
+      "excerpt": "Receiver Rome Odunze on Thursday was presented with the 2026 Jeff Dickerson Good Guy Award by the Chicago chapter of the Pro Football Writers of America.",
+      "content": "Receiver Rome Odunze on Thursday was presented with the 2026 Jeff Dickerson Good Guy Award by the Chicago chapter of the Pro Football Writers of America.",
+      "scrapedAt": "2027-01-01T19:37:14.920Z"
+    },
+    {
+      "id": "3b54bd56bb4449e7",
+      "title": "Jahmyr Gibbs-led Lions play Caleb Williams and the Bears for the NFC North title",
+      "author": null,
+      "source": "ESPN",
+      "sourceUrl": "http://www.espn.com/nfl/preview?gameId=401873169",
+      "publishedAt": "2026-12-31T19:42:33Z",
+      "excerpt": "— On one side, it's Jared Goff, Jahmyr Gibbs and the rolling Detroit Lions. On the other side, it's Caleb Williams, Jeffery Simmons and the loaded Chicago Bears.",
+      "content": "— On one side, it's Jared Goff, Jahmyr Gibbs and the rolling Detroit Lions. On the other side, it's Caleb Williams, Jeffery Simmons and the loaded Chicago Bears.",
+      "scrapedAt": "2027-01-01T19:37:09.316Z"
     },
     {
       "id": "2314365724c741f7",
@@ -8437,6 +8492,50 @@
       "excerpt": null,
       "content": "",
       "scrapedAt": "2026-12-31T19:40:07.110Z"
+    },
+    {
+      "id": "9598c4c666e1e5e6",
+      "title": "Chicago Bears rookie TE Sam Roush heads to injured reserve with a lacerated kidney",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2027/01/01/sam-roush-lacerated-kidney-chicago-bears/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2027-01-01T19:37:16.394Z"
+    },
+    {
+      "id": "e8086a2e560bc3fc",
+      "title": "Column: Just 2 years after the worst year in Chicago sports history, the arrow is pointing up in 2027",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2027/01/01/chicago-sports-2027-arrow-up/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2027-01-01T19:37:16.394Z"
+    },
+    {
+      "id": "26644a72394628d6",
+      "title": "5 things to watch in Chicago Bears-Detroit Lions with NFC North on the line — plus our Week 17 predictions",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2027/01/01/chicago-bears-detroit-lions-week-17-predictions/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2027-01-01T19:37:16.394Z"
+    },
+    {
+      "id": "87526700ba46848a",
+      "title": "Chicago Bears playoff tracker: Sunday’s game vs. Detroit Lions will decide NFC North — and what a loss means",
+      "author": null,
+      "source": "Chicago Tribune",
+      "sourceUrl": "https://www.chicagotribune.com/2026/12/31/chicago-bears-nfl-playoffs-nfc-north/",
+      "publishedAt": null,
+      "excerpt": null,
+      "content": "",
+      "scrapedAt": "2027-01-01T19:37:16.394Z"
     }
   ]
 }
